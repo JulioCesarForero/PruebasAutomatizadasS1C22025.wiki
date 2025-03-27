@@ -13,6 +13,14 @@ Ghost está estructurado como una aplicación web moderna y desacoplada con una 
 Fuente:
 * [Documentación de la arquitectura de Ghost](https://ghost.org/docs/architecture/)
 
+# Patrones de Arquitectura
+
+Por definir
+
+# Patrones de Diseño
+
+Por definir
+
 # Estructura de Directorios
 
 Estructura modular
@@ -20,4 +28,3 @@ Estructura modular
 Fuente:
 
 * [Repositorio Código](https://github.com/TryGhost/Ghost)
-lenguajes usados en la aplicación, estructura de directorios, patrones arquitectónicos y de diseño usados en la Aplicación Bajo Prueba (ABP).
