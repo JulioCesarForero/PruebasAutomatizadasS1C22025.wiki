@@ -22,11 +22,11 @@ _Agregue imagenes o videos que complementan la información dada en el reporte._
 
 ## Contexto
 
-_en esta sección se debe detallar el contexto en el que fue ejecutado el escenario de prueba._
+en esta sección se debe detallar el contexto en el que fue ejecutado el escenario de prueba.
 
-_1. Versión de la app._
-_2. Sistema operativo. Windows XX, Mac XX, Ubuntu XX_
-_3. Browser ( nombre y versión ): [all | Chrome XX | Firefox XX | IE XX | Safari XX | Mobile Chrome XX |  Android X.X Web Browser | iOS XX Safari | iOS XX UIWebView | iOS XX  WKWebView ]_
+ - [ ] Versión de la app.
+ - [ ] Sistema operativo. Windows XX, Mac XX, Ubuntu XX
+ - [ ] Browser ( nombre y versión ): [all | Chrome XX | Firefox XX | IE XX | Safari XX | Mobile Chrome XX |  Android X.X Web Browser | iOS XX Safari | iOS XX UIWebView | iOS XX  WKWebView ]
 
 ## Información Adicional
 
