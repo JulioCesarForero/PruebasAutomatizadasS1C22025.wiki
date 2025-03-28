@@ -51,17 +51,17 @@ Estos patrones mejoran la mantenibilidad, extensibilidad y claridad del sistema.
 
 Ghost tiene una estructura clara y modular. Se divide principalmente en dos partes:
 
-* core/: código fuente de la aplicación Ghost.
-  * core/server/: lógica del backend (modelos, servicios, API, frontend, migraciones).
-  * core/admin/: cliente Ember.js para administración.
-  * core/shared/: configuraciones, logger, helpers comunes.
-  * core/test/: pruebas unitarias y funcionales.
-* content/: contiene los datos persistentes y configurables por el usuario.
-  * content/data/: base de datos (ej. ghost.db para SQLite).
-  * content/images/: imágenes subidas.
-  * content/themes/: temas instalados.
-  * content/logs/: logs del sistema.
-  * content/adapters/: adaptadores personalizados.
+* `core/:` código fuente de la aplicación Ghost.
+  * `core/server/:` lógica del backend (modelos, servicios, API, frontend, migraciones).
+  * `core/admin/:` cliente Ember.js para administración.
+  * `core/shared/:` configuraciones, logger, helpers comunes.
+  * `core/test/:` pruebas unitarias y funcionales.
+* `content/:` contiene los datos persistentes y configurables por el usuario.
+  * `content/data/:` base de datos (ej. ghost.db para SQLite).
+  * `content/images/:` imágenes subidas.
+  * `content/themes/:` temas instalados.
+  * `content/logs/:` logs del sistema.
+  * `content/adapters/:` adaptadores personalizados.
 
 Esta estructura permite actualizaciones del core sin afectar contenido o personalizaciones.
 
