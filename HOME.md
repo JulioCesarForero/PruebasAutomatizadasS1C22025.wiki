@@ -10,6 +10,7 @@ Bienvenido a la Wiki del Equipo 9 para la materia de Pruebas Automatizadas de So
 - **Nombre de la aplicación:** [Ghost 5.110]
 - **URL:** [Enlace a la aplicación](https://ghost.org/)
 - **Descripción breve:** "Ghost is a powerful app for professional publishers to create, share, and grow a business around their content. It comes with modern tools to build a website, publish content, send newsletters & offer paid subscriptions to members."
+- **Aplicación Bajo Pruebas:** [Enlace](https://github.com/JulioCesarForero/PruebasAutomatizadasS1C22025/wiki/Conocimiento-de-la-ABP-(Aplicaci%C3%B3n-Bajo-Prueba))
 
 ## Entregas
 
