@@ -23,17 +23,10 @@ Bienvenido a la Wiki del Equipo 9 para la materia de Pruebas Automatizadas de So
 
 ## Páginas Adicionales
 
-### Funcionalidades
-Lista detallada de todas las funcionalidades identificadas en la aplicación bajo prueba.
+### Otros Recursos
+[Plantilla Reporte de incidencias](https://github.com/JulioCesarForero/PruebasAutomatizadasS1C22025/wiki/Plantilla-Reporte-de-incidencias)
 
-[Contenido detallado de las 15+ funcionalidades]
+### Share Point de entregas
+[Sharepoint Entregas Grupo 9](https://uniandes-my.sharepoint.com/:f:/g/personal/jc_foreroo1_uniandes_edu_co/Epy22WrpISxBr1rMqAijFy4B3KtBdduHM1z04dwKNwl-8Q?e=zUocP3)
 
-### Inventario-Pruebas
-Inventario completo de pruebas exploratorias realizadas con enlaces a los videos correspondientes.
 
-[Contenido detallado del inventario de pruebas]
-
-### Defectos
-Listado completo de los defectos encontrados y reportados en el sistema de registro de incidencias.
-
-[Contenido detallado de los defectos]
