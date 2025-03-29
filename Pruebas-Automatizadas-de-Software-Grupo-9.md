@@ -9,9 +9,9 @@ Bienvenido a la Wiki del Equipo 9 para la materia de Pruebas Automatizadas de So
 - [César Forero] - [[jc.foreroo1@uniandes.edu.co](mailto:jc.foreroo1@uniandes.edu.co)]
 
 ### Aplicación Bajo Prueba
-- **Nombre de la aplicación:** [Nombre]
-- **URL:** [Enlace a la aplicación]
-- **Descripción breve:** [Breve descripción de la aplicación]
+- **Nombre de la aplicación:** [Ghost 5.110]
+- **URL:** [Enlace a la aplicación](https://ghost.org/)
+- **Descripción breve:** "Ghost is a powerful app for professional publishers to create, share, and grow a business around their content. It comes with modern tools to build a website, publish content, send newsletters & offer paid subscriptions to members."
 
 ## Entregas
 
@@ -31,11 +31,10 @@ Esta semana nos enfocamos en la exploración inicial de la aplicación, la ident
 ### Entregables
 
 #### 1. Sistema de Registro de Incidencias
-- **Herramienta utilizada:** [Nombre de la herramienta (JIRA, GitHub Issues, etc.)]
-- **URL de acceso:** [Enlace]
+- **Herramienta utilizada:** GitHub Issues
+- **URL de acceso:** [Enlace](https://github.com/JulioCesarForero/PruebasAutomatizadasS1C22025/issues)
 - **Credenciales para tutores:** 
-  - Usuario: [usuario]
-  - Contraseña: [contraseña]
+  - El acceso al proyecto es Publico y se han agregado las opciones correspondientes para que puedan acceder a Recursos de MIRO y OneDrive Respectivamente. 
 
 #### 2. Funcionalidades Identificadas
 | ID | Nombre | Descripción |
