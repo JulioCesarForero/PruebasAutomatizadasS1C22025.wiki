@@ -40,25 +40,18 @@ Esta semana nos enfocamos en la exploración inicial de la aplicación, la ident
 [Ver inventario completo de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/jc_foreroo1_uniandes_edu_co/EazTOIlXjXlNmr0hv0LDZKEB47yayH4Q612qcbIpa_7KFA?e=diVkOS)
 
 #### 4. Defectos Reportados
-| ID | Título | Severidad | Funcionalidad | Enlace al Reporte |
-|----|--------|-----------|---------------|-------------------|
-| D01 | [Título del defecto 1] | [Alta/Media/Baja] | F03 | [Enlace] |
-| D02 | [Título del defecto 2] | [Alta/Media/Baja] | F05 | [Enlace] |
-| ... | ... | ... | ... | ... |
-| D10 | [Título del defecto 10] | [Alta/Media/Baja] | F12 | [Enlace] |
 
-[Ver listado completo de defectos](./Defectos)
+[Ver listado completo de defectos](https://github.com/JulioCesarForero/PruebasAutomatizadasS1C22025/labels/bug)
 
 #### 5. Modelos
-##### Modelo de GUI
-![Modelo de GUI](./images/modelo-gui.png)
 
-[Ver imagen en tamaño completo](./images/modelo-gui.png)
+##### Modelo de GUI
+[Ver Modelo de GUI](https://miro.com/app/board/uXjVILWGnZw=/?moveToWidget=3458764622885537257&cot=14)
+
 
 ##### Modelo de Dominio
-![Modelo de Dominio](./images/modelo-dominio.png)
+[Ver Modelo de Dominio](https://uniandes-my.sharepoint.com/:i:/g/personal/jc_foreroo1_uniandes_edu_co/Ec2dVi2HJ05Hvs9L5O8L7usBskOMHK-e7DDvKAqa7AYQeg?e=6dND0a)
 
-[Ver imagen en tamaño completo](./images/modelo-dominio.png)
 
 #### 6. Reporte Final
 - [Descargar Reporte PDF](./files/Semana1-Reporte.pdf)
