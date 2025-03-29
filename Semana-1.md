@@ -50,9 +50,12 @@ Esta semana nos enfocamos en la exploración inicial de la aplicación, la ident
 
 [Ver Modelo de GUI Miro](https://miro.com/app/board/uXjVILWGnZw=/?share_link_id=767802039239)
 
+![Pruebas Automatizadas S1 C2 2025 - Entrega Semana 1 - Ghost GUI - Grupo 9](https://github.com/user-attachments/assets/b7a4d38e-8ad5-45f8-8ab0-abf965f79add)
+
 ##### Modelo de Dominio
 [Ver Modelo de Dominio](https://uniandes-my.sharepoint.com/:i:/g/personal/jc_foreroo1_uniandes_edu_co/Ec2dVi2HJ05Hvs9L5O8L7usBskOMHK-e7DDvKAqa7AYQeg?e=6dND0a)
 
+![Pruebas Automatizadas S1 C2 2025 - Entrega Semana 1 - Ghost Modelo Entidad Relacion  - Grupo 9](https://github.com/user-attachments/assets/ee639547-66f8-48ba-84ef-c677fd6dbb64)
 
 #### 6. Reporte Final
 - [Descargar Reporte PDF](./files/Semana1-Reporte.pdf)
