@@ -1,5 +1,3 @@
-## Inicio
-
 Bienvenido a la Wiki del Equipo 9 para la materia de Pruebas Automatizadas de Software. Aquí encontrarás toda la documentación relacionada con nuestras entregas semanales, procesos de prueba y resultados.
 
 ### Integrantes del Equipo
@@ -48,14 +46,8 @@ Esta semana nos enfocamos en la exploración inicial de la aplicación, la ident
 [Ver listado completo de funcionalidades](./Funcionalidades)
 
 #### 3. Inventario de Pruebas Exploratorias
-| ID | Funcionalidad | Escenario | Comportamiento Esperado | Resultado | Video |
-|----|---------------|-----------|-------------------------|----------|-------|
-| P01 | F01 | [Descripción escenario 1] | [Comportamiento esperado] | [Resultado obtenido] | [Enlace] |
-| P02 | F01 | [Descripción escenario 2] | [Comportamiento esperado] | [Resultado obtenido] | [Enlace] |
-| P03 | F02 | [Descripción escenario 1] | [Comportamiento esperado] | [Resultado obtenido] | [Enlace] |
-| ... | ... | ... | ... | ... | ... |
 
-[Ver inventario completo de pruebas](./Inventario-Pruebas)
+[Ver inventario completo de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/jc_foreroo1_uniandes_edu_co/EazTOIlXjXlNmr0hv0LDZKEB47yayH4Q612qcbIpa_7KFA?e=diVkOS)
 
 #### 4. Defectos Reportados
 | ID | Título | Severidad | Funcionalidad | Enlace al Reporte |
