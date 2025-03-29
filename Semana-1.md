@@ -47,7 +47,8 @@ Esta semana nos enfocamos en la exploración inicial de la aplicación, la ident
 
 ##### Modelo de GUI
 [Ver Modelo de GUI Vector PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/jc_foreroo1_uniandes_edu_co/ETSHXSMuC4JOiaZzlF_JdC0BnkrK-vmpatm-yQB_Nhx0Gw?e=U82X6R)
-[Ver Modelo de GUI Miro] https://miro.com/app/board/uXjVILWGnZw=/?share_link_id=767802039239
+
+[Ver Modelo de GUI Miro](https://miro.com/app/board/uXjVILWGnZw=/?share_link_id=767802039239)
 
 ##### Modelo de Dominio
 [Ver Modelo de Dominio](https://uniandes-my.sharepoint.com/:i:/g/personal/jc_foreroo1_uniandes_edu_co/Ec2dVi2HJ05Hvs9L5O8L7usBskOMHK-e7DDvKAqa7AYQeg?e=6dND0a)
