@@ -58,3 +58,5 @@ Esta semana nos enfocamos en la exploración inicial de la aplicación, la ident
 - [Descargar Reporte PDF](./files/Semana1-Reporte.pdf)
 
 ---
+### Anexo
+[Videos de Pruebas Exploratorias y Defectos](https://uniandes-my.sharepoint.com/:f:/r/personal/jc_foreroo1_uniandes_edu_co/Documents/Pruebas%20Automatizadas%20S1C2%202025%20Grupo%209/Semana%201/[VideosPruebasExploratorias](https://uniandes-my.sharepoint.com/:f:/r/personal/jc_foreroo1_uniandes_edu_co/Documents/Pruebas%20Automatizadas%20S1C2%202025%20Grupo%209/Semana%201/VideosPruebasExploratorias?csf=1&web=1&e=QNc4x4)?csf=1&web=1&e=QNc4x4)
