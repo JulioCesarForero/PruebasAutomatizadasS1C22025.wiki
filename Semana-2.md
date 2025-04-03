@@ -44,6 +44,8 @@ Describimos aquí la estrategia utilizada para contactar a los participantes de 
 
 #### 4. Análisis de Resultados  
 - **Video de análisis:**  
+  [Estructura del Video](./estructuravideo)
+
   [[Enlace al video](https://youtu.be/ejemplo)](https://youtu.be/ejemplo)
 
 - **Hipotesis, Desarrollo y Conclusiones**
